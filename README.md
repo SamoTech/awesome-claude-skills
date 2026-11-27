@@ -109,6 +109,11 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[SamoTech/skills-tree](https://github.com/SamoTech/skills-tree)** - Platform-agnostic skills and capability registry: 2,488 curated public skills with generated Agent Skills packages
+  - Live machine-readable registry: [docs/api/skills.json](https://raw.githubusercontent.com/SamoTech/skills-tree/main/docs/api/skills.json)
+  - Browse at https://samotech.github.io/skills-tree/ — CLI on PyPI: `pip install skills-tree`
+  - MIT-licensed; every skill carries category, evidence, and quality metadata
+
 
 ### Individual Skills
 
